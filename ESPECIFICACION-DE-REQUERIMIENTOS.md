@@ -16,7 +16,7 @@
 > * Realizar una operación de Venta con medios de pagos online
 
 
-**2. REQUERIMIENTOS NO FUCNIONALES**
+**2. REQUERIMIENTOS NO FUNCIONALES**
 > * El sistema debe ofrecer una interfaz de uso intuitiva y sencilla.
 > * La interfaz del usuario deberá de presentar un sistema de ayuda, facilitando el trabajo en cuanto al manejo del mismo.
 > * El sistema garantizará a los usuarios un desempeño en cuanto a los datos almacenados en el sistema ofreciéndole una confiabilidad a esta misma.
