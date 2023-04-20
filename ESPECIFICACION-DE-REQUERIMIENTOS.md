@@ -27,31 +27,24 @@
 #US01: Como Admninistrador quiero
 > * Validarme como Administrador
 > * Ver productos denunciados
-> * Desbloquear productos denunciados que considere 
-> * Desbloquear usuarios bloqueados 
+> * Desbloquear productos denunciados que considere permitidos
 > * Bloquear usuarios
+> * Desbloquear usuarios
 
 #US02: Como Usuario No Registrado quiero
-> * Leer información a cerca del sitio
-> * Autenticarme en el sistema ReTrueque o ingresar como visitante
+> * Recorrer el sitio y ver todos los productos 
+> * Registrarme en el sistema ReTrueque para poder operar
+> * Denunciar un producto que considero no permitido
+> * Recibir novedades y ofertas por EMail
 
 #US03: Como Usuario Registrado quiero
 > * Autenticarme en el sistema ReTrueque
-> * Ajustar mis datos personales, 
+> * Editar mis datos personales
 > * Cambiar mi contraseña
-> * Ajustar mis productos publicados
+> * Editar mis productos publicados
 > * Trocar un producto de otro usuario por uno mio
 > * Denunciar un producto que considero no permitido
 > * Comprar un producto de otro usuario que esté a la venta
 > * Ver datos de contacto de otro usuario
 > * Listar productos por categorías,
 > * Listar productos por condición de intercambio
-
-#US04: Como Usuario Visitante quiero
-> * Registrarme en el sistema ReTrueque
-> * Ajustar stock
-> * Trocar un producto de otro usuario por uno mio
-> * Denunciar un producto que considero no permitido
-> * Comprar un producto de otro usuario 
-
-
