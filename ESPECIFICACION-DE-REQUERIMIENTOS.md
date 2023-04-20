@@ -48,3 +48,10 @@
 > * Ver datos de contacto de otro usuario
 > * Listar productos por categorías,
 > * Listar productos por condición de intercambio
+
+#US04: Como Usuario Visitante quiero
+> * Registrarme en el sistema ReTrueque
+> * Ajustar stock
+> * Trocar un producto de otro usuario por uno mio
+> * Denunciar un producto que considero no permitido
+> * Comprar un producto de otro usuario 
