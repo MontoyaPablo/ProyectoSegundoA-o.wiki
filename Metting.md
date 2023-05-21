@@ -18,4 +18,25 @@
 * Se plantean y aclaran dudas
 * Se comparte material de utilidad para la resolución del Sprint1
 
+08/05/2023:
+* Castillo Patricia, deja la cursada, reorganizando las actividades pendientes del sprint 
+
+11/05/2023:
+* Se dividen las actividades para el Sprint2:
+Back: Velazquez, Noemi - De la Fuente Luciano 
+Front: Morales, Anibal - Rodriguez, Laura - Montoya Pablo
+
+12/05/2023:
+* Nos reunimos para ver los avances del Sprint plantear y resolver dudas
+
+15/05/2023:
+* Nos reunimos para ver los avances del Sprint plantear y resolver dudas
+
+17/05/2023:
+* Nos reunimos para ver los avances del Sprint plantear y resolver dudas
+
+18/05/2023:
+* Nos reunimos para ver los avances del Sprint plantear y resolver dudas
+
+
 
