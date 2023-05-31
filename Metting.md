@@ -1,4 +1,4 @@
-SPRINT 0
+### SPRINT 0
 ***
 
 SPRINT PLANNING
@@ -12,7 +12,7 @@ SPRINT PLANNING
 * Se presenta formulario requerido por ISPC para la conformacion de grupos.
 * Se define como Scrum Master a la compañera Velazquez Noemi. 
 
-SPRINT 1
+### SPRINT 1
 ***
 
 PLANNING MEETING
@@ -26,12 +26,11 @@ DAILY MEETING
 04/05/2023 : 
 Se plantean dudas sobre el enrutamiento en Angular, Pablo Montoya nos comparte material relacionado, también se comparte material de MySQL. Se analizan los diagramas de clases y Casos de uso que se realizaron del año pasado remarcando lo que hay que tener en cuenta de acuerdo a los cambios que deben tenerse en cuenta
 
-REVIEW MEETING
-07/05/2023
+REVIEW MEETING - 07/05/2023
 Nos reunimos para revisar y realizar modificaciones que sean necesarias para hacer la entrega del sprint. No se pudo cumplir con las actividades propuestas ya que una de las compañeras que se había comprometido en realizar la tarea del front dejo la cursada sin avisar, por lo que se reorganizan las actividades para poder entregar el sprint. 
 
 
-SPRINT 2
+### SPRINT 2
 ***
 
 PLANNIG MEETING
@@ -69,9 +68,9 @@ REVIEW MEETING
 21/05/2023:
 Se cumple con las tareas del sprint así como las actividades pendientes del  sprint anterior, logrando asi cumplir con las objetivos esperados.
 
-SPRINT 3
+### SPRINT 3
 ***
 
 SPRINT PLANING
-30/05/2023: Nos reunimos para confirmar los integrantes del proyecto para una mejor organización para este Sprint, confirmando que Pablo Montoya, Anibal Morales, Laura Rodriguez y Noemi Velazquez continúan con la cursada de la tecnicatura. Por otro lado se revisa y se completa el proyecto en GitHub según lo sugerido en la clase del 29/05, Agregando Issues, Milestones por Sprints, se completa y reorganiza el tablero Kanban.
+>30/05/2023: Nos reunimos para confirmar los integrantes del proyecto para una mejor organización para este Sprint, confirmando que Pablo Montoya, Anibal Morales, Laura Rodriguez y Noemi Velazquez continúan con la cursada de la tecnicatura. Por otro lado se revisa y se completa el proyecto en GitHub según lo sugerido en la clase del 29/05, Agregando Issues, Milestones por Sprints, se completa y reorganiza el tablero Kanban.
 Se distribuyen las tareas del sprint. 
