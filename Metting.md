@@ -1,7 +1,7 @@
 ### SPRINT 0
 ***
 
-SPRINT PLANNING
+PLANING MEETING
 >15/04/2023 : Primera  reunion del grupo. 
 >* Se presentaron nuevos compañeros de proyecto.
 >* Se acordo el proyecto a seguir durante el año, retomando el prototipo de ReTrueque. (  [Repositorio ReTrueque](https://github.com/ClusterTwo/Cluster2.git) )
