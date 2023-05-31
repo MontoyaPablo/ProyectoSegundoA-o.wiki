@@ -66,11 +66,11 @@ Se comparte material que puede ayudar a solucionar el error con el Crud. Se come
 
 REVIEW MEETING
 21/05/2023:
-Se cumple con las tareas del sprint así como las actividades pendientes del  sprint anterior, logrando asi cumplir con las objetivos esperados.
+Se cumple con las actividades pendientes del  sprint anterior, y quedan pendientes las actividades del front de este sprint.
 
 ### SPRINT 3
 ***
 
 SPRINT PLANING
 30/05/2023: Nos reunimos para confirmar los integrantes del proyecto para una mejor organización para este Sprint, confirmando que Pablo Montoya, Anibal Morales, Laura Rodriguez y Noemi Velazquez continúan con la cursada de la tecnicatura. Por otro lado se revisa y se completa el proyecto en GitHub según lo sugerido en la clase del 29/05, Agregando Issues, Milestones por Sprints, se completa y reorganiza el tablero Kanban.
-Se distribuyen las tareas del sprint. 
+Se distribuyen las tareas del sprint actual y las pendientes del sprint anterior.
