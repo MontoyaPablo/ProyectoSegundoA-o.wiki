@@ -1,3 +1,7 @@
+SPRINT 0
+***
+
+SPRINT PLANNING
 15/04/2023 : Primera  reunion del grupo. 
 
 * Se presentaron nuevos compañeros de proyecto.
@@ -8,22 +12,40 @@
 * Se presenta formulario requerido por ISPC para la conformacion de grupos.
 * Se define como Scrum Master a la compañera Velazquez Noemi. 
 
+SPRINT 1
+***
+
+PLANNING MEETING
 03/05/2023 :
-* Vacaflor Rosalia y Avila, Laura han manifestado que por una cuestio nde tiempos dejan la cursada
+* Vacaflor Rosalia y Avila, Laura han manifestado que por una cuestion de tiempos dejan la cursada
 * Se realiza la division de tareas para el Sprint1:
 * Back: Montoya, Pablo - Velazquez, Noemi - De la Fuente, Luciano - Caminos, Dario
 * Front: Morales, Anibal - Rodriguez, Laura - Castillo, Patricia
 
+DAILY MEETING
 04/05/2023 : 
-* Se plantean y aclaran dudas
-* Se comparte material de utilidad para la resolución del Sprint1
+Se plantean dudas sobre el enrutamiento en Angular, Pablo Montoya nos comparte material relacionado, también se comparte material de MySQL. Se analizan los diagramas de clases y Casos de uso que se realizaron del año pasado remarcando lo que hay que tener en cuenta de acuerdo a los cambios que deben tenerse en cuenta
 
+REVIEW MEETING
+07/05/2023
+Nos reunimos para revisar y realizar modificaciones que sean necesarias para hacer la entrega del sprint. No se pudo cumplir con las actividades propuestas ya que una de las compañeras que se había comprometido en realizar la tarea del front dejo la cursada sin avisar, por lo que se reorganizan las actividades para poder entregar el sprint. 
+
+
+SPRINT 2
+***
+
+PLANNIG MEETING
 08/05/2023:
-* Castillo Patricia, deja la cursada, reorganizando las actividades pendientes del sprint 
+Nos reorganizamos para este srpint teniendo en cuenta ademas las actividades que quedaron pendientes del sprint anterior.
+En el front y pendientes del front del sprint 1: Anibal Morales, Laura Rodriguez y Pablo Montoya,  en el back Noemi Velazquez y Luciano de la Fuente
+
+DAILY MEETING
+09/05/2023:
+
 
 11/05/2023:
 * Se dividen las actividades para el Sprint2:
-Back: Velazquez, Noemi - De la Fuente Luciano 
+Back: Velazquez, Noemi - De la Fuente Luciano - Caminos Dario
 Front: Morales, Anibal - Rodriguez, Laura - Montoya Pablo
 
 12/05/2023:
@@ -33,10 +55,23 @@ Front: Morales, Anibal - Rodriguez, Laura - Montoya Pablo
 * Nos reunimos para ver los avances del Sprint plantear y resolver dudas
 
 17/05/2023:
-* Nos reunimos para ver los avances del Sprint plantear y resolver dudas
+Luciano de La Fuente y Darío Caminos manifiestan que por cuestiones laborales no continuaran con la cursada, por lo que las tareas que debían hacer son reasignadas para que las realice Noemi Velazquez
 
+DAILY MEETING
 18/05/2023:
-* Nos reunimos para ver los avances del Sprint plantear y resolver dudas
+Nos reunimos para ver los avances, se plantea un error que se presenta en el panel panel de control al intentar cargar un registro de Pedidos desde el panel de control de Django.
 
+DAILY MEETING
+19/05/2023:
+Se comparte material que puede ayudar a solucionar el error con el Crud. Se comentan los avances del sprint. 
 
+REVIEW MEETING
+21/05/2023:
+Se cumple con las tareas del sprint así como las actividades pendientes del  sprint anterior, logrando asi cumplir con las objetivos esperados.
 
+SPRINT 3
+***
+
+SPRINT PLANING
+30/05/2023: Nos reunimos para confirmar los integrantes del proyecto para una mejor organización para este Sprint, confirmando que Pablo Montoya, Anibal Morales, Laura Rodriguez y Noemi Velazquez continúan con la cursada de la tecnicatura. Por otro lado se revisa y se completa el proyecto en GitHub según lo sugerido en la clase del 29/05, Agregando Issues, Milestones por Sprints, se completa y reorganiza el tablero Kanban.
+Se distribuyen las tareas del sprint. 
