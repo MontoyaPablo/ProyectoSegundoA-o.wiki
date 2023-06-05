@@ -72,5 +72,18 @@ Se cumple con las actividades pendientes del  sprint anterior, y quedan pendient
 ***
 
 SPRINT PLANING
-30/05/2023: Nos reunimos para confirmar los integrantes del proyecto para una mejor organización para este Sprint, confirmando que Pablo Montoya, Anibal Morales, Laura Rodriguez y Noemi Velazquez continúan con la cursada de la tecnicatura. Por otro lado se revisa y se completa el proyecto en GitHub según lo sugerido en la clase del 29/05, Agregando Issues, Milestones por Sprints, se completa y reorganiza el tablero Kanban.
+30/05/2023: 
+Nos reunimos para confirmar los integrantes del proyecto para una mejor organización para este Sprint, confirmando que Pablo Montoya, Anibal Morales, Laura Rodriguez y Noemi Velazquez continúan con la cursada de la tecnicatura. Por otro lado se revisa y se completa el proyecto en GitHub según lo sugerido en la clase del 29/05, Agregando Issues, Milestones por Sprints, se completa y reorganiza el tablero Kanban.
 Se distribuyen las tareas del sprint actual y las pendientes del sprint anterior.
+DAILY MEETING
+31/05/2023: 
+Pablo Montoya manifiesta que deja de cursar por lo que quedamos solo tres integrantes, dada esta situación, nos dividimos las tareas del sprint Front: Laura Rodriguez y Anibal Morales - Back Noemi Velazquez.
+DAILY MEETING
+01/06/2023: 
+Se presentan las dificultades que se presentan en el back, dado que tirar errores, Laura se comparte link del repositorio del Profesor Carlos. Laura y Anibal Morales estan trabajando en el front en las pages de Registro y productos. 
+DAILY MEETING
+03/06/2023: Se logran Los API Rest para el alta de Productos y el alta de Usuarios. 
+REVIEW MEETING
+04/06/2023: Acordamos realizar un resumen de lo logrado hasta el momento con el sprint y con el proyecto en general estamos bastante conformes con el avance del mismo, dada la cantidad de integrantes, a pesar de esto no es mucho lo que falta para poder cumplir con los objetivos de los sprints.
+Se expone en el siguiente video los avances logrados 
+
