@@ -1,0 +1,1 @@
+Actualizacion del documento IEEE830 especificacion de requerimientos de software, insertando todos los cambios realizados hasta el dia de la fecha a travez de los sprints solicitados, añadiendo las nuevas funcionalidades e-commerce. 
