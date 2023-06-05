@@ -89,5 +89,6 @@ DAILY MEETING
 
 REVIEW MEETING
 04/06/2023: Analizando lo logrado hasta el momento con el sprint y con el proyecto en general estamos bastante conformes con el avance del mismo, dada la cantidad de integrantes, y a pesar de esto no es mucho lo que falta para poder cumplir con lo solicitado hasta el momento. Basicamente solo falta ver que se conecte el front a través del url del api.
-Se expone en el siguiente video los avances logrados 
+Se expone en el siguiente video los avances logrados https://drive.google.com/file/d/15Feni0sYGr7qgtzGe3cJndlDpnPKdnmH/view
+
 
