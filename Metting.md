@@ -88,6 +88,6 @@ DAILY MEETING
 03/06/2023: Se logran Los API Rest para el alta de Productos y el alta de Usuarios. 
 
 REVIEW MEETING
-04/06/2023: Acordamos realizar un resumen de lo logrado hasta el momento con el sprint y con el proyecto en general estamos bastante conformes con el avance del mismo, dada la cantidad de integrantes, a pesar de esto no es mucho lo que falta para poder cumplir con los objetivos de los sprints.
+04/06/2023: Analizando lo logrado hasta el momento con el sprint y con el proyecto en general estamos bastante conformes con el avance del mismo, dada la cantidad de integrantes, y a pesar de esto no es mucho lo que falta para poder cumplir con lo solicitado hasta el momento. Basicamente solo falta ver que se conecte el front a través del url del api.
 Se expone en el siguiente video los avances logrados 
 
