@@ -91,4 +91,44 @@ REVIEW MEETING
 04/06/2023: Analizando lo logrado hasta el momento con el sprint y con el proyecto en general estamos bastante conformes con el avance del mismo, dada la cantidad de integrantes, y a pesar de esto no es mucho lo que falta para poder cumplir con lo solicitado hasta el momento. Basicamente solo falta ver que se conecte el front a través del url del api.
 Se expone en el siguiente video los avances logrados https://drive.google.com/file/d/15Feni0sYGr7qgtzGe3cJndlDpnPKdnmH/view
 
+### SPRINT 4
+***
+
+SPRINT PLANING
+06/06/2023: 
+Para el proximo sprint basicamente tenemos dos actividades : Completar las APiRest, dado que solo hay dos: Alta de Usuarios y Alta de Productos, y por otro lado ver la conexion de los endpoints desde Angular. Noemi Velazquez se encarga de la primer tarea y Anibal Morales y Lara Rodriguez de la segunda actividad.
+
+DAILY MEETING
+08/06/2023: 
+Se exponen los inconvenientes: Falta material para ambas tareas. Se acuerda ver las clases grabadas y material de clase.
+
+DAILY MEETING
+10/06/2023: 
+Noemi Velazquez comuncia que estarian completas las APiRest pudiendo hacer el CRUD - por lo que se suma a la busqueda de material para poder realizar el consumo de los endpoints.
+
+DAILY MEETING
+12/06/2023: 
+No se ha podido avanzar, probando de varias formas sin tener exito.
+
+DAILY MEETING
+14/06/2023: 
+No se ha podido avanzar, probando de varias formas sin tener exito.
+
+DAILY MEETING
+16/06/2023: 
+No se ha podido avanzar, probando de varias formas sin tener exito.
+
+DAILY MEETING
+18/06/2023: 
+Se logra conectar con el endpoint Mostrar Productos, por mensaje en comsola. Ahora hay que trabajar en mostrar en una tabla este listado
+
+DAILY MEETING
+20/06/2023: 
+Se muestra un listado de productos en Angular en una tabla. Se replantea el modelo de negocio. Acordando que un usuario no registrado puede comprar y un usuario registrado puede vender por lo que solo esos usuarios pueden agregar un producto, modificar un producto publicado por el, o eliminar un producto publicado por el, asi como ver un historico de sus ventas. Y se reorganizan las tareas a partir de esto.
+
+
+
+
+
+
 
