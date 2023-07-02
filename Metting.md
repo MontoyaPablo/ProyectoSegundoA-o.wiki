@@ -126,8 +126,10 @@ DAILY MEETING
 20/06/2023: 
 Se muestra un listado de productos en Angular en una tabla. Se replantea el modelo de negocio. Acordando que un usuario no registrado puede comprar y un usuario registrado puede vender por lo que solo esos usuarios pueden agregar un producto, modificar un producto publicado por el, o eliminar un producto publicado por el, asi como ver un historico de sus ventas. Y se reorganizan las tareas a partir de esto.
 
-
-
+DAILY MEETING 
+01/07/2023: 
+Exponemos mediante un video los avances y logros alcanzados hasta la finalizacion de este sprint. En general estamos bastante conformes con el avance del mismo, dada la cantidad de integrantes y el esfuerzo de cada uno de nosotros para alcanzar los objetivos propuestos. 
+A continuacion dejamos evidencia del link con el video antes mencionado: https://drive.google.com/file/d/1QjJjiPjS8cjwOQZvn4rxjw2pw-JRUPS8/view 
 
 
 
